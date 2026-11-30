@@ -1,0 +1,17 @@
+{
+  "hdri": { "enabled": true, "path": "./assets/hdri/desert.hdr", "setAsBackground": true, "exposure": 1.1 },
+  "weapons": {
+    "0": { "paths": ["./assets/weapons/m4a1.glb"], "targetLength": 0.78, "offset": [0.0, -0.02, -0.18], "rotY": 3.14159 },
+    "1": { "paths": ["./assets/weapons/sr25.glb"], "targetLength": 0.95, "offset": [0.0, -0.02, -0.22], "rotY": 3.14159 },
+    "2": { "paths": ["./assets/weapons/m249.glb"], "targetLength": 0.92, "offset": [0.0, -0.04, -0.18], "rotY": 3.14159 },
+    "3": { "paths": ["./assets/weapons/at4.glb"],  "targetLength": 1.05, "offset": [0.04, 0.02, -0.14], "rotY": 3.14159 }
+  },
+  "vehicles": {
+    "tank": { "paths": ["./assets/vehicles/tank.glb"], "targetLength": 7.6, "rotY": 0 },
+    "ifv":  { "paths": ["./assets/vehicles/ifv.glb"],  "targetLength": 6.6, "rotY": 0 }
+  },
+  "characters": {
+    "ally":  { "paths": ["./assets/characters/soldier_blue.glb"], "targetHeight": 1.82, "rotY": 0 },
+    "enemy": { "paths": ["./assets/characters/soldier_red.glb"],  "targetHeight": 1.82, "rotY": 0 }
+  }
+}

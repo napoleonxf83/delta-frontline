@@ -1,0 +1,1 @@
+将从 Poly Haven 下载的 1K/2K .hdr 文件重命名为 desert.hdr 放入此目录即可自动生效。

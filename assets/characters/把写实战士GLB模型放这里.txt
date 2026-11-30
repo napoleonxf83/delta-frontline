@@ -1,0 +1,1 @@
+支持文件名：soldier_blue.glb、soldier_red.glb（支持 Mixamo 骨骼奔跑动画自动播放）。

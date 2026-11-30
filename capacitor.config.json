@@ -1,0 +1,8 @@
+{
+  "appId": "com.deltafrontline.game",
+  "appName": "三角洲：破晓前线",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}

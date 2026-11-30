@@ -1,0 +1,10 @@
+{
+  "name": "delta-frontline-vscode-ipad",
+  "version": "3.0.0",
+  "private": true,
+  "description": "三角洲：破晓前线 v3.0 — 多层建筑 · 基地攻防 · 局域网联机",
+  "scripts": {
+    "start": "python server.py",
+    "dev": "python server.py"
+  }
+}

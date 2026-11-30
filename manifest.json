@@ -1,0 +1,10 @@
+{
+  "name": "三角洲：破晓前线",
+  "short_name": "破晓前线",
+  "description": "3D 现代战术战场 — 适配 iPad 全屏触控与桌面键鼠",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0e13",
+  "theme_color": "#0b0e13"
+}
