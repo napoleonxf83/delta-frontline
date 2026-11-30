@@ -1,10 +1,5 @@
 # 三角洲：破晓防线 v5.1（一键自动拉取 HDRI + 写实骨骼战士）
 
-## 零配置一键启动（电脑 + iPad 局域网联机）
-解压后在 VS Code 终端只需运行这一行命令：
-```powershell
-python server.py
-```
 首次启动时，`server.py` 会**自动联网下载**并配置好：
 1. **Poly Haven 1K 写实黄昏 HDRI 天空贴图**（`assets/hdri/desert.hdr`）→ 自动开启真实金属环境反射。
 2. **Mixamo 写实骨骼动画战士模型**（`assets/characters/soldier_blue.glb` / `soldier_red.glb`）→ 自动替换蓝红双方步兵并播放真实奔跑骨骼动画。
